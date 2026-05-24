@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyprian Andrew Garpida — BS Computer Science · Data Science</title>
+  <meta name="description" content="Portfolio of Cyprian Andrew Garpida — BS Computer Science with a Data Science specialization. Projects, certifications, and skills in Python, ML, and analytics." />
+  <meta name="author" content="Cyprian Andrew Garpida" />
+  <meta name="theme-color" content="#0a0e1f" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Cyprian Andrew Garpida — Data Science Portfolio" />
+  <meta property="og:description" content="Fresh-grad data scientist · Python · ML · Analytics" />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0e1f'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' font-family='monospace' font-size='30' font-weight='700' fill='%2300d9ff'%3ECG%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:wght@400;500;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind (Play CDN, configured below) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Space Grotesk"', 'sans-serif'],
+            sans: ['"DM Sans"', 'sans-serif'],
+            mono: ['"Fira Code"', 'monospace'],
+          },
+          colors: {
+            ink: {
+              900: '#0a0e1f',
+              800: '#0f1530',
+              700: '#151c3d',
+              600: '#1c244f',
+            },
+            cyan2: '#00d9ff',
+            violet2: '#a855f7',
+            pink2: '#ec4899',
+          },
+          boxShadow: {
+            glow: '0 0 40px -10px rgba(0,217,255,0.5)',
+            glowViolet: '0 0 40px -10px rgba(168,85,247,0.5)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body class="font-sans bg-white text-slate-900 dark:bg-ink-900 dark:text-slate-100 antialiased selection:bg-cyan2 selection:text-ink-900">
+
+  <!-- Particle background canvas -->
+  <div id="tsparticles" class="fixed inset-0 -z-10 opacity-60 dark:opacity-100 pointer-events-none"></div>
+
+  <!-- Nav -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all">
+    <nav class="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between backdrop-blur-md bg-white/70 dark:bg-ink-900/70 border-b border-slate-200/60 dark:border-white/10">
+      <a href="#hero" class="font-display font-bold text-lg tracking-tight flex items-center gap-2">
+        <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-cyan2 to-violet2 text-ink-900 font-mono text-sm">CG</span>
+        <span class="hidden sm:inline">Cyprian<span class="text-cyan2">.</span></span>
+      </a>
+
+      <ul class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#ventures">Ventures</a></li>
+        <li><a class="nav-link" href="#certificates">Certificates</a></li>
+        <li><a class="nav-link" href="#timeline">Education</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-3">
+        <button id="themeToggle" aria-label="Toggle theme"
+          class="h-9 w-9 grid place-items-center rounded-lg border border-slate-200 dark:border-white/10 hover:border-cyan2 hover:text-cyan2 transition">
+          <i class="bx bx-moon dark:hidden text-lg"></i>
+          <i class="bx bx-sun hidden dark:inline text-lg"></i>
+        </button>
+        <button id="navToggle" class="md:hidden h-9 w-9 grid place-items-center rounded-lg border border-slate-200 dark:border-white/10" aria-label="Open menu">
+          <i class="bx bx-menu text-xl"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-b border-slate-200 dark:border-white/10 bg-white/95 dark:bg-ink-900/95 backdrop-blur">
+      <ul class="px-6 py-4 flex flex-col gap-3 text-sm font-medium">
+        <li><a class="block py-2" href="#about">About</a></li>
+        <li><a class="block py-2" href="#skills">Skills</a></li>
+        <li><a class="block py-2" href="#projects">Projects</a></li>
+        <li><a class="block py-2" href="#ventures">Ventures</a></li>
+        <li><a class="block py-2" href="#certificates">Certificates</a></li>
+        <li><a class="block py-2" href="#timeline">Education</a></li>
+        <li><a class="block py-2" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Social sidebar -->
+  <aside class="hidden lg:flex fixed left-6 bottom-6 z-40 flex-col items-center gap-4">
+    <a href="https://github.com/Garpss" target="_blank" rel="noopener" class="social-ico" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+    <a href="https://www.linkedin.com/in/cyprian-andrew-garpida-3aaa56401/" target="_blank" rel="noopener" class="social-ico" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+    <a href="mailto:cyprianandrew.g@gmail.com" class="social-ico" aria-label="Email"><i class="bx bx-envelope"></i></a>
+    <a href="https://www.facebook.com/justtgarps/" target="_blank" rel="noopener" class="social-ico" aria-label="Facebook"><i class="bx bxl-facebook"></i></a>
+    <span class="h-24 w-px bg-gradient-to-b from-cyan2/60 to-transparent"></span>
+  </aside>
+
+  <!-- Hero -->
+  <section id="hero" class="relative min-h-screen flex items-center px-6 pt-24">
+    <div class="mx-auto max-w-7xl w-full grid md:grid-cols-12 gap-10 items-center">
+      <div class="md:col-span-7">
+        <div class="inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-400/10 text-emerald-400 px-3 py-1 text-xs font-medium mb-6">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
+          </span>
+          Open to work · 2026
+        </div>
+
+        <!-- Terminal window -->
+        <div class="terminal mb-8">
+          <div class="terminal-bar">
+            <span class="dot bg-red-500"></span>
+            <span class="dot bg-yellow-400"></span>
+            <span class="dot bg-green-500"></span>
+            <span class="ml-3 text-xs font-mono opacity-70">cyprian@portfolio: ~</span>
+          </div>
+          <div class="terminal-body font-mono">
+            <p><span class="text-emerald-400">$</span> whoami</p>
+            <h1 class="text-3xl sm:text-5xl md:text-6xl font-display font-bold leading-tight my-2">
+              Hi, I'm <span class="bg-gradient-to-r from-cyan2 via-violet2 to-pink2 bg-clip-text text-transparent">Cyprian Andrew Garpida</span><span class="caret">_</span>
+            </h1>
+            <p><span class="text-emerald-400">$</span> cat role.txt</p>
+            <p class="text-lg sm:text-xl mt-2">
+              <span id="typewriter" class="text-cyan2"></span><span class="caret">_</span>
+            </p>
+          </div>
+        </div>
+
+        <p class="text-base sm:text-lg max-w-xl text-slate-600 dark:text-slate-300 mb-8">
+          BS Computer Science · Data Science · Mapúa University. Student by day, founder by everything-else. I turn data into insights — and ideas into running businesses.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="#projects" class="btn-primary">
+            <i class="bx bx-rocket text-lg"></i> View My Projects
+          </a>
+          <a href="#ventures" class="btn-secondary">
+            <i class="bx bx-store-alt text-lg"></i> See My Ventures
+          </a>
+          <a href="assets/resume.pdf" download id="resumeBtn" class="btn-ghost">
+            <i class="bx bx-download text-lg"></i> Resume
+          </a>
+        </div>
+
+        <div class="mt-10 flex flex-wrap gap-2">
+          <span class="chip">Data Science</span>
+          <span class="chip">Machine Learning</span>
+          <span class="chip">Python</span>
+          <span class="chip">Founder · 2 Businesses</span>
+          <span class="chip">Director · Corp Secretary</span>
+        </div>
+      </div>
+
+      <!-- Floating code card -->
+      <div class="md:col-span-5">
+        <div class="glass-card p-6 transform-gpu hover:-translate-y-1 transition relative">
+          <div class="absolute -inset-1 rounded-2xl bg-gradient-to-r from-cyan2/30 via-violet2/30 to-pink2/30 blur-2xl -z-10"></div>
+          <p class="font-mono text-xs text-slate-400 mb-3">// stats.py</p>
+<pre class="font-mono text-sm leading-6 overflow-x-auto"><span class="text-pink2">from</span> me <span class="text-pink2">import</span> Cyprian
+
+me = Cyprian(
+  school   = <span class="text-emerald-400">"Mapúa University"</span>,
+  degree   = <span class="text-emerald-400">"BS CS · Data Science"</span>,
+  founder_of = [
+    <span class="text-emerald-400">"Sargo Cafe"</span>,
+    <span class="text-emerald-400">"Chick N' Dip"</span>,
+  ],
+  loves    = [<span class="text-emerald-400">"Python"</span>, <span class="text-emerald-400">"ML"</span>, <span class="text-emerald-400">"Building things"</span>],
+)
+
+<span class="text-pink2">print</span>(me.mission())
+<span class="text-slate-500"># → Use data to build businesses that matter.</span></pre>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll cue -->
+    <a href="#about" class="absolute bottom-6 left-1/2 -translate-x-1/2 text-xs font-mono text-slate-400 hover:text-cyan2 transition flex flex-col items-center gap-1">
+      scroll
+      <i class="bx bx-chevron-down text-xl animate-bounce"></i>
+    </a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="relative px-6 py-24">
+    <div class="mx-auto max-w-7xl">
+      <h2 class="section-title" data-reveal>About <span class="text-cyan2">Me</span></h2>
+      <p class="section-sub" data-reveal>Who I am, what I bring, and what I'm looking for.</p>
+
+      <div class="grid md:grid-cols-12 gap-10 mt-12">
+        <!-- Photo -->
+        <div class="md:col-span-4 flex justify-center" data-reveal>
+          <div class="relative">
+            <div class="absolute -inset-2 rounded-full bg-gradient-to-r from-cyan2 via-violet2 to-pink2 blur-xl opacity-60 animate-pulse-slow"></div>
+            <div class="relative w-56 h-56 rounded-full overflow-hidden ring-4 ring-white/10 bg-ink-700 grid place-items-center">
+              <img src="assets/img/profile.png" alt="Cyprian Andrew Garpida" class="w-full h-full object-cover object-top" onerror="this.outerHTML='<div class=&quot;font-display text-6xl font-bold text-cyan2&quot;>CG</div>'" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Bio -->
+        <div class="md:col-span-8 space-y-5" data-reveal>
+          <p class="text-lg leading-relaxed text-slate-700 dark:text-slate-300">
+            I'm a <strong class="text-ink-900 dark:text-white">BS Computer Science · Data Science</strong> student at <strong class="text-cyan2">Mapúa University</strong> — and an active <strong class="text-cyan2">student-entrepreneur</strong>.
+          </p>
+          <p class="leading-relaxed text-slate-600 dark:text-slate-400">
+            I'm a co-founder, Director, and Corporate Secretary of <strong class="text-ink-900 dark:text-white">GLS Ventures Corporation</strong> (<em>Sargo Cafe</em>) and the President, Chairman, and founder of <strong class="text-ink-900 dark:text-white">G&amp;L Commercial Inc.</strong> (<em>Chick N' Dip</em>). I love the moment when a dataset stops being noise and starts telling a story — and I apply the same lens to running real businesses: build around what you understand, measure what matters, ship the next iteration.
+          </p>
+          <p class="leading-relaxed text-slate-600 dark:text-slate-400">
+            My toolkit is Python-first (Pandas, scikit-learn, TensorFlow), but I'm just as comfortable wrangling SQL, building dashboards, leading staff, or rolling out a new menu. Graduating soon and looking to combine technical depth with real operational experience.
+          </p>
+
+          <!-- Quick stats -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-6">
+            <div class="stat-card"><div class="stat-num" data-count="2">0</div><div class="stat-label">Businesses Founded</div></div>
+            <div class="stat-card"><div class="stat-num" data-count="2">0</div><div class="stat-label">Corporations</div></div>
+            <div class="stat-card"><div class="stat-num" data-count="21">0</div><div class="stat-label">Coursera Certificates</div></div>
+            <div class="stat-card"><div class="stat-num" data-count="3">0</div><div class="stat-label">Projects Shipped</div></div>
+          </div>
+
+          <!-- Looking for -->
+          <div class="mt-6 rounded-xl border border-cyan2/30 bg-cyan2/5 p-4 flex items-start gap-3">
+            <i class="bx bx-target-lock text-cyan2 text-xl mt-0.5"></i>
+            <p class="text-sm">
+              <strong class="text-cyan2">What I'm looking for:</strong>
+              an entry-level <em>Data Scientist</em>, <em>ML Engineer</em>, or <em>Business / Data Analyst</em> role where technical skills meet real-world impact — open to roles that bridge data, product, and business strategy.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Radar chart card -->
+      <div class="mt-16 grid md:grid-cols-2 gap-8 items-center" data-reveal>
+        <div>
+          <h3 class="font-display text-2xl font-bold mb-3">Skill snapshot</h3>
+          <p class="text-slate-600 dark:text-slate-400 max-w-lg">
+            A quick radar of where I spend most of my time. This animates in once you scroll here — built with Chart.js.
+          </p>
+          <ul class="mt-5 space-y-2 text-sm text-slate-600 dark:text-slate-400">
+            <li><i class="bx bx-check text-cyan2"></i> Strongest: Python, EDA, Data Viz</li>
+            <li><i class="bx bx-check text-cyan2"></i> Comfortable: SQL, ML basics, Statistics</li>
+            <li><i class="bx bx-check text-cyan2"></i> Growing: Deep Learning, Cloud, MLOps</li>
+          </ul>
+        </div>
+        <div class="glass-card p-6">
+          <canvas id="skillRadar" height="320"></canvas>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="relative px-6 py-24 bg-slate-50 dark:bg-ink-800/40">
+    <div class="mx-auto max-w-7xl">
+      <h2 class="section-title" data-reveal>Skills & <span class="text-cyan2">Tools</span></h2>
+      <p class="section-sub" data-reveal>The stack I lean on for data, modeling, and shipping.</p>
+
+      <!-- Tabs -->
+      <div class="mt-10 flex flex-wrap gap-2 justify-center" data-reveal>
+        <button class="skill-tab active" data-tab="languages">Languages</button>
+        <button class="skill-tab" data-tab="ml">ML / AI</button>
+        <button class="skill-tab" data-tab="data">Data Tools</button>
+        <button class="skill-tab" data-tab="web">Web / Dev</button>
+        <button class="skill-tab" data-tab="concepts">Concepts</button>
+        <button class="skill-tab" data-tab="business">Business &amp; Leadership</button>
+      </div>
+
+      <!-- Tab panels -->
+      <div class="mt-10 max-w-4xl mx-auto" data-reveal>
+        <div class="skill-panel active" data-panel="languages">
+          <div class="skill-row" data-tip="Daily driver"><span>Python</span><div class="bar"><div class="fill" style="--w:92%"></div></div><b>92%</b></div>
+          <div class="skill-row" data-tip="Queries & analytics"><span>SQL</span><div class="bar"><div class="fill" style="--w:80%"></div></div><b>80%</b></div>
+          <div class="skill-row" data-tip="Stats workhorse"><span>R</span><div class="bar"><div class="fill" style="--w:65%"></div></div><b>65%</b></div>
+          <div class="skill-row" data-tip="Web / scripting"><span>JavaScript</span><div class="bar"><div class="fill" style="--w:70%"></div></div><b>70%</b></div>
+          <div class="skill-row" data-tip="OOP fundamentals"><span>Java</span><div class="bar"><div class="fill" style="--w:60%"></div></div><b>60%</b></div>
+          <div class="skill-row" data-tip="From coursework"><span>C / C++</span><div class="bar"><div class="fill" style="--w:55%"></div></div><b>55%</b></div>
+        </div>
+
+        <div class="skill-panel" data-panel="ml">
+          <div class="skill-row" data-tip="Used in 4 projects"><span>scikit-learn</span><div class="bar"><div class="fill" style="--w:85%"></div></div><b>85%</b></div>
+          <div class="skill-row" data-tip="DL framework"><span>TensorFlow / Keras</span><div class="bar"><div class="fill" style="--w:70%"></div></div><b>70%</b></div>
+          <div class="skill-row" data-tip="Research preferred"><span>PyTorch</span><div class="bar"><div class="fill" style="--w:60%"></div></div><b>60%</b></div>
+          <div class="skill-row" data-tip="Wrangling daily"><span>Pandas / NumPy</span><div class="bar"><div class="fill" style="--w:90%"></div></div><b>90%</b></div>
+          <div class="skill-row" data-tip="Charts & plots"><span>Matplotlib / Seaborn</span><div class="bar"><div class="fill" style="--w:82%"></div></div><b>82%</b></div>
+          <div class="skill-row" data-tip="Building"><span>NLP basics (spaCy, NLTK)</span><div class="bar"><div class="fill" style="--w:60%"></div></div><b>60%</b></div>
+        </div>
+
+        <div class="skill-panel" data-panel="data">
+          <div class="skill-row"><span>Jupyter / Colab</span><div class="bar"><div class="fill" style="--w:92%"></div></div><b>92%</b></div>
+          <div class="skill-row"><span>Tableau</span><div class="bar"><div class="fill" style="--w:75%"></div></div><b>75%</b></div>
+          <div class="skill-row"><span>Power BI</span><div class="bar"><div class="fill" style="--w:70%"></div></div><b>70%</b></div>
+          <div class="skill-row"><span>Excel / Sheets</span><div class="bar"><div class="fill" style="--w:88%"></div></div><b>88%</b></div>
+          <div class="skill-row"><span>MySQL / PostgreSQL</span><div class="bar"><div class="fill" style="--w:78%"></div></div><b>78%</b></div>
+        </div>
+
+        <div class="skill-panel" data-panel="web">
+          <div class="skill-row"><span>HTML / CSS / Tailwind</span><div class="bar"><div class="fill" style="--w:80%"></div></div><b>80%</b></div>
+          <div class="skill-row"><span>React (basics)</span><div class="bar"><div class="fill" style="--w:65%"></div></div><b>65%</b></div>
+          <div class="skill-row"><span>Git / GitHub</span><div class="bar"><div class="fill" style="--w:85%"></div></div><b>85%</b></div>
+          <div class="skill-row"><span>REST APIs</span><div class="bar"><div class="fill" style="--w:72%"></div></div><b>72%</b></div>
+          <div class="skill-row"><span>VS Code</span><div class="bar"><div class="fill" style="--w:95%"></div></div><b>95%</b></div>
+        </div>
+
+        <div class="skill-panel" data-panel="concepts">
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div class="concept-chip">Data Wrangling</div>
+            <div class="concept-chip">EDA</div>
+            <div class="concept-chip">Statistical Analysis</div>
+            <div class="concept-chip">Regression</div>
+            <div class="concept-chip">Classification</div>
+            <div class="concept-chip">Clustering</div>
+            <div class="concept-chip">Feature Engineering</div>
+            <div class="concept-chip">Model Evaluation</div>
+            <div class="concept-chip">NLP (Intro)</div>
+            <div class="concept-chip">A/B Testing</div>
+            <div class="concept-chip">Time Series (Intro)</div>
+            <div class="concept-chip">Database Design</div>
+          </div>
+        </div>
+
+        <div class="skill-panel" data-panel="business">
+          <p class="text-center text-sm text-slate-500 dark:text-slate-400 mb-5">Real competencies developed through founding and running two F&amp;B businesses.</p>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div class="concept-chip">Food &amp; Beverage Operations</div>
+            <div class="concept-chip">Retail Business Management</div>
+            <div class="concept-chip">Staff Hiring &amp; Supervision</div>
+            <div class="concept-chip">Product Development</div>
+            <div class="concept-chip">Business Expansion Planning</div>
+            <div class="concept-chip">Customer Experience Optimization</div>
+            <div class="concept-chip">Branding &amp; Concept Development</div>
+            <div class="concept-chip">Operational Workflow Improvement</div>
+            <div class="concept-chip">Entrepreneurial Leadership</div>
+            <div class="concept-chip">Corporate Governance (Director / Corp Sec)</div>
+            <div class="concept-chip">Investor Relations &amp; Equity Deals</div>
+            <div class="concept-chip">POS &amp; Retail Systems</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech logo strip -->
+      <div class="mt-16" data-reveal>
+        <p class="text-center text-xs uppercase tracking-widest text-slate-400 mb-6">Tools I use</p>
+        <div class="flex flex-wrap items-center justify-center gap-6 text-4xl">
+          <i class="devicon-python-plain colored" title="Python"></i>
+          <i class="devicon-jupyter-plain colored" title="Jupyter"></i>
+          <i class="devicon-tensorflow-original colored" title="TensorFlow"></i>
+          <i class="devicon-pytorch-original colored" title="PyTorch"></i>
+          <i class="devicon-pandas-original colored" title="Pandas"></i>
+          <i class="devicon-numpy-original colored" title="NumPy"></i>
+          <i class="devicon-mysql-original colored" title="MySQL"></i>
+          <i class="devicon-postgresql-plain colored" title="PostgreSQL"></i>
+          <i class="devicon-r-original colored" title="R"></i>
+          <i class="devicon-javascript-plain colored" title="JavaScript"></i>
+          <i class="devicon-react-original colored" title="React"></i>
+          <i class="devicon-git-plain colored" title="Git"></i>
+          <i class="devicon-github-original dark:text-white" title="GitHub"></i>
+          <i class="devicon-vscode-plain colored" title="VS Code"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="relative px-6 py-24">
+    <div class="mx-auto max-w-7xl">
+      <h2 class="section-title" data-reveal>Featured <span class="text-cyan2">Projects</span></h2>
+      <p class="section-sub" data-reveal>Real-world builds — live products, tools, and systems I've shipped.</p>
+
+      <!-- Filters -->
+      <div class="mt-10 flex flex-wrap gap-2 justify-center" data-reveal>
+        <button class="proj-filter active" data-filter="all">All</button>
+        <button class="proj-filter" data-filter="web">Web</button>
+        <button class="proj-filter" data-filter="system">Systems</button>
+        <button class="proj-filter" data-filter="data">Data Science</button>
+      </div>
+
+      <!-- Project grid -->
+      <div id="projectGrid" class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Chick N Dip Website — featured -->
+        <article class="project-card md:col-span-2 lg:col-span-2 row-span-2 featured" data-cat="web" data-repo="Garpss/chickndip">
+          <div class="project-thumb bg-gradient-to-br from-red-500/30 via-orange-400/20 to-yellow-400/20">
+            <span class="proj-badge">Live · Web</span>
+            <img src="assets/img/chickndip.png" alt="Chick N Dip" class="h-24 object-contain opacity-90" />
+          </div>
+          <div class="project-body">
+            <h3>Chick N' Dip — Franchise Website</h3>
+            <p>Official website for Chick N' Dip (G&amp;L Commercial Inc.) — a Filipino-flavor chicken concept. Built to handle franchise inquiries and brand presence online. Features a contact/franchise form, product showcase, and brand story.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>Tailwind</span><span>JavaScript</span><span>Vercel</span><span>Formspree</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn-ghost" data-action="open" href="#"><i class="bx bx-info-circle"></i> Details</a>
+              <a class="btn-ghost" href="https://chickndip.vercel.app/user" target="_blank" rel="noopener"><i class="bx bx-link-external"></i> Live Site</a>
+              <span class="repo-stats text-xs text-slate-400 ml-auto"><i class="bx bxs-star"></i> <b data-stars>—</b> · <i class="bx bx-git-branch"></i> <b data-forks>—</b></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Zentro POS -->
+        <article class="project-card" data-cat="system" data-repo="Garpss/ZentroPOS">
+          <div class="project-thumb bg-gradient-to-br from-cyan2/30 to-violet2/30">
+            <span class="proj-badge">System</span>
+            <span class="text-5xl opacity-80">🖥️</span>
+          </div>
+          <div class="project-body">
+            <h3>Zentro POS</h3>
+            <p>A point-of-sale system built for small F&amp;B businesses. Handles orders, inventory tracking, and sales reporting.</p>
+            <div class="project-tags"><span>POS</span><span>JavaScript</span><span>GitHub</span></div>
+            <div class="project-actions">
+              <a class="btn-ghost" data-action="open" href="#"><i class="bx bx-info-circle"></i> Details</a>
+              <a class="btn-ghost" href="https://github.com/Garpss/ZentroPOS" target="_blank" rel="noopener"><i class="bx bxl-github"></i> Code</a>
+              <span class="repo-stats text-xs text-slate-400 ml-auto"><i class="bx bxs-star"></i> <b data-stars>—</b> · <i class="bx bx-git-branch"></i> <b data-forks>—</b></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Portfolio -->
+        <article class="project-card" data-cat="web" data-repo="Garpss/Portfolio-">
+          <div class="project-thumb bg-gradient-to-br from-cyan2/30 to-blue-500/30">
+            <span class="proj-badge">Web</span>
+            <span class="text-5xl opacity-80">🌐</span>
+          </div>
+          <div class="project-body">
+            <h3>This Portfolio</h3>
+            <p>Built from scratch with HTML, Tailwind, Chart.js, and tsParticles. Deployed on Vercel.</p>
+            <div class="project-tags"><span>HTML</span><span>Tailwind</span><span>JS</span><span>Vercel</span></div>
+            <div class="project-actions">
+              <a class="btn-ghost" data-action="open" href="#"><i class="bx bx-info-circle"></i> Details</a>
+              <a class="btn-ghost" href="https://github.com/Garpss/Portfolio-" target="_blank" rel="noopener"><i class="bx bxl-github"></i> Code</a>
+              <span class="repo-stats text-xs text-slate-400 ml-auto"><i class="bx bxs-star"></i> <b data-stars>—</b> · <i class="bx bx-git-branch"></i> <b data-forks>—</b></span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="text-center mt-10 text-sm text-slate-500" data-reveal>
+        See more on
+        <a class="text-cyan2 underline-offset-4 hover:underline" href="https://github.com/Garpss" target="_blank" rel="noopener">github.com/Garpss</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- Ventures & Leadership -->
+  <section id="ventures" class="relative px-6 py-24">
+    <div class="mx-auto max-w-7xl">
+      <h2 class="section-title" data-reveal>Ventures &amp; <span class="text-cyan2">Leadership</span></h2>
+      <p class="section-sub" data-reveal>
+        I'm not just a student. I'm a founder, director, and corporate officer of two active businesses — and an alumnus of a third. Here's the operator side of me.
+      </p>
+
+      <div class="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+        <article class="venture-card" data-reveal>
+          <div class="venture-head">
+            <div class="venture-mono venture-mono--sargo">
+              <img src="assets/img/sargo.png" alt="Sargo Cafe logo" />
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between flex-wrap gap-2">
+                <h3>Sargo Cafe</h3>
+                <span class="venture-status active">Active</span>
+              </div>
+              <p class="venture-corp">GLS Ventures Corporation</p>
+              <div class="venture-roles">
+                <span>Co-Founder</span>
+                <span>Director</span>
+                <span>Corporate Secretary</span>
+                <span>Shareholder</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="venture-desc">
+            Modern food &amp; beverage concept offering coffee, refreshers, rice meals, pasta, appetizers, and billiards. Incorporated Nov 23, 2024 at Citywalk Avenue, San Roque, Tarlac.
+          </p>
+
+          <div class="venture-metric">
+            <i class="bx bx-trending-up"></i>
+            <div>
+              <b>Identified market opportunity &amp; led a successful expansion</b>
+              <span>Feb 14, 2026 — scaled seating capacity, daily customer volume, and team headcount to meet growing student-market demand.</span>
+            </div>
+          </div>
+
+          <div class="venture-tags">
+            <span>Staff Recruitment</span>
+            <span>Workflow Optimization</span>
+            <span>Menu Adjustments</span>
+            <span>Customer Experience</span>
+            <span>Retail Expansion</span>
+          </div>
+
+          <div class="venture-actions">
+            <a class="venture-cta venture-cta--fb" href="https://www.facebook.com/people/Sargo-Cafe/61568507998773/" target="_blank" rel="noopener" aria-label="Visit Sargo Cafe on Facebook">
+              <i class="bx bxl-facebook"></i>
+              <span>Facebook</span>
+              <i class="bx bx-link-external"></i>
+            </a>
+            <a class="venture-cta venture-cta--ig" href="https://www.instagram.com/sargo.cafe?igsh=MTBpdWJhNTBic2UwNA%3D%3D" target="_blank" rel="noopener" aria-label="Visit Sargo Cafe on Instagram">
+              <i class="bx bxl-instagram"></i>
+              <span>Instagram</span>
+              <i class="bx bx-link-external"></i>
+            </a>
+          </div>
+        </article>
+        <article class="venture-card" data-reveal>
+          <div class="venture-head">
+            <div class="venture-mono venture-mono--chick">
+              <img src="assets/img/chickndip.png" alt="Chick N' Dip logo" />
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between flex-wrap gap-2">
+                <h3>Chick N' Dip</h3>
+                <span class="venture-status active">Active</span>
+              </div>
+              <p class="venture-corp">G&amp;L Commercial Inc.</p>
+              <div class="venture-roles">
+                <span>Founder</span>
+                <span>President</span>
+                <span>Chairman</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="venture-desc">
+            Filipino-flavor chicken concept — tenders &amp; meals, burgers, sandwiches, sides, beverages, desserts, and signature dips. Soft-opened Jan 23, 2026 along Getha Road, Maliwalo, Tarlac (near TSU Lucinda).
+          </p>
+
+          <div class="venture-metric">
+            <i class="bx bx-rocket"></i>
+            <div>
+              <b>Soft-launch ready in under 3 months</b>
+              <span>from incorporation to opening — led construction, product development, and brand.</span>
+            </div>
+          </div>
+
+          <div class="venture-tags">
+            <span>Construction Planning</span>
+            <span>Store Design</span>
+            <span>Product Development</span>
+            <span>Branding Direction</span>
+            <span>Operational Systems</span>
+            <span>Scalability Planning</span>
+          </div>
+
+          <div class="venture-actions">
+            <a class="venture-cta venture-cta--fb" href="https://www.facebook.com/people/Chick-N-Dip/61579659344092/" target="_blank" rel="noopener" aria-label="Visit Chick N' Dip on Facebook">
+              <i class="bx bxl-facebook"></i>
+              <span>Facebook</span>
+              <i class="bx bx-link-external"></i>
+            </a>
+            <a class="venture-cta venture-cta--ig" href="https://www.instagram.com/chickndip.inc" target="_blank" rel="noopener" aria-label="Visit Chick N' Dip on Instagram">
+              <i class="bx bxl-instagram"></i>
+              <span>Instagram</span>
+              <i class="bx bx-link-external"></i>
+            </a>
+          </div>
+        </article>
+        <article class="venture-card lg:col-span-2" data-reveal>
+          <div class="venture-head">
+            <div class="venture-mono opacity-80">🥤</div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between flex-wrap gap-2">
+                <h3>Drip Cafe <span class="text-sm font-normal text-slate-400 dark:text-slate-500">— first venture</span></h3>
+                <span class="venture-status exited">Exited · Feb 2024</span>
+              </div>
+              <p class="venture-corp">San Isidro, Tarlac, Tarlac</p>
+              <div class="venture-roles">
+                <span>10% Investor</span>
+                <span>Marketing Contributor</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="venture-desc">
+            Invested in this small coffee shop on Aug 11, 2023 as my first hands-on F&amp;B exposure. Contributed marketing strategies and brand visibility ideas. Exited in Feb 2024 by selling shares back to the owner.
+          </p>
+
+          <div class="venture-metric">
+            <i class="bx bx-bulb"></i>
+            <div>
+              <b>Key lesson:</b>
+              <span>slow traffic doesn't always reflect product quality — it usually reflects weak market positioning and brand awareness.</span>
+            </div>
+          </div>
+
+          <div class="venture-tags">
+            <span>Marketing Strategy</span>
+            <span>Brand Visibility</span>
+            <span>Customer Acquisition</span>
+            <span>Equity Exit</span>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Philosophy quote -->
+      <div class="mt-12 max-w-3xl mx-auto" data-reveal>
+        <blockquote class="venture-quote">
+          <i class="bx bxs-quote-alt-left text-cyan2 text-2xl"></i>
+          <p>Build concepts around products and experiences you personally understand and believe in. That's how you make businesses that are sustainable <em>and</em> customer-driven.</p>
+          <footer>— my operating philosophy</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates -->
+  <section id="certificates" class="relative px-6 py-24 bg-slate-50 dark:bg-ink-800/40">
+    <div class="mx-auto max-w-7xl">
+      <h2 class="section-title" data-reveal>Certifications & <span class="text-cyan2">Coursera</span></h2>
+      <p class="section-sub" data-reveal>
+        <strong class="text-cyan2">21 verifiable Coursera credentials</strong> from Stanford, Johns Hopkins, UC schools, University of London, Michigan, and more — covering data science, AI/ML, algorithms, and programming. <em class="opacity-75">More on the way.</em>
+      </p>
+
+      <div class="mt-8 flex items-center justify-between flex-wrap gap-4" data-reveal>
+        <div class="flex flex-wrap gap-2">
+          <button class="cert-filter active" data-cf="all">All <span class="opacity-60">21</span></button>
+          <button class="cert-filter" data-cf="data">Data Science</button>
+          <button class="cert-filter" data-cf="ml">AI / ML</button>
+          <button class="cert-filter" data-cf="algo">Algorithms</button>
+          <button class="cert-filter" data-cf="prog">Programming</button>
+        </div>
+        <div class="flex items-center gap-2 text-sm">
+          <button id="viewGrid" class="cert-view active" aria-label="Grid view"><i class="bx bx-grid-alt"></i></button>
+          <button id="viewCarousel" class="cert-view" aria-label="Carousel view"><i class="bx bx-carousel"></i></button>
+        </div>
+      </div>
+
+      <div id="certWrap" class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" data-reveal>
+
+
+        <a class="cert-card" data-cc="ml" href="https://www.coursera.org/account/accomplishments" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">UC Davis</span>
+            <span class="cert-grade grade-great">93.75%</span>
+          </div>
+          <h3>Computer Simulations</h3>
+          <p>Coursera · Jul 2025</p>
+          <div class="cert-tags"><span>AI/ML</span><span>Simulations</span><span>Systems Thinking</span><span>Comp. Thinking</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="ml" href="https://coursera.org/verify/JTECGCGP9TYL" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">UC Santa Cruz</span>
+            <span class="cert-grade grade-excellent">96.83%</span>
+          </div>
+          <h3>Cyber-Physical Systems: Modeling &amp; Simulation</h3>
+          <p>Coursera · Jul 2025</p>
+          <div class="cert-tags"><span>Systems Design</span><span>Simulation</span><span>Math. Modeling</span><span>Cyber Eng.</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="data" href="https://coursera.org/verify/IPQMJ38HL6BY" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">University of Colorado</span>
+            <span class="cert-grade grade-great">90.21%</span>
+          </div>
+          <h3>Data Warehouse Concepts, Design &amp; Integration</h3>
+          <p>Coursera · Jul 2025</p>
+          <div class="cert-tags"><span>Data Warehousing</span><span>ETL</span><span>SQL</span><span>BI</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="prog" href="https://coursera.org/verify/CS5WRY7US1TA" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">CalArts</span>
+            <span class="cert-grade grade-perfect">100%</span>
+          </div>
+          <h3>Visual Elements of User Interface Design</h3>
+          <p>Coursera · Jul 2025</p>
+          <div class="cert-tags"><span>UI/UX</span><span>Visual Design</span><span>Typography</span><span>HCI</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="data" href="https://coursera.org/verify/WLJFV1B2CT2X" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">Johns Hopkins</span>
+            <span class="cert-grade grade-perfect">100%</span>
+          </div>
+          <h3>Statistical Inference</h3>
+          <p>Coursera · Jul 2025</p>
+          <div class="cert-tags"><span>Statistical Inference</span><span>Bayesian</span><span>Hypothesis Testing</span><span>Probability</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="prog" href="https://coursera.org/verify/DMUSV5PTH4J4" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">U. of Minnesota</span>
+            <span class="cert-grade grade-excellent">97.36%</span>
+          </div>
+          <h3>Engineering Practices for Building Quality Software</h3>
+          <p>Coursera · Jul 2025</p>
+          <div class="cert-tags"><span>Software Quality</span><span>Testing</span><span>CI/CD</span><span>Software Design</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="algo" href="https://coursera.org/verify/ICU0G6JQ2JVO" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">CU Boulder</span>
+            <span class="cert-grade grade-perfect">100%</span>
+          </div>
+          <h3>Trees and Graphs: Basics</h3>
+          <p>Coursera · Mar 2025</p>
+          <div class="cert-tags"><span>Graph Theory</span><span>Algorithms</span><span>Data Structures</span><span>Python</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="algo" href="https://coursera.org/verify/1QBG5VSSSGT2" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">Stanford University</span>
+            <span class="cert-grade grade-perfect">100%</span>
+          </div>
+          <h3>Greedy Algorithms, MSTs &amp; Dynamic Programming</h3>
+          <p>Coursera · Mar 2025</p>
+          <div class="cert-tags"><span>Algorithms</span><span>Graph Theory</span><span>Data Structures</span><span>Comp. Thinking</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="prog" href="https://coursera.org/verify/N2DSLERCYHVU" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">Rice University</span>
+            <span class="cert-grade grade-excellent">99.20%</span>
+          </div>
+          <h3>Interactive Programming in Python (Part 1)</h3>
+          <p>Coursera · Feb 2025</p>
+          <div class="cert-tags"><span>Python</span><span>Event-Driven</span><span>App Dev</span><span>UI Components</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="prog" href="https://coursera.org/verify/23GUIVBOOGFE" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">Arm</span>
+            <span class="cert-grade grade-perfect">100%</span>
+          </div>
+          <h3>Introduction to Microprocessors</h3>
+          <p>Coursera · Feb 2025</p>
+          <div class="cert-tags"><span>Computer Architecture</span><span>Memory Mgmt</span><span>C</span><span>System Prog.</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="algo" href="https://coursera.org/verify/ZJNZELAEJ83U" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">UC San Diego</span>
+            <span class="cert-grade grade-perfect">100%</span>
+          </div>
+          <h3>Introduction to Graph Theory</h3>
+          <p>Coursera · Feb 2025</p>
+          <div class="cert-tags"><span>Graph Theory</span><span>Algorithms</span><span>Combinatorics</span><span>Network Analysis</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="data" href="https://coursera.org/verify/532422KZGGKN" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">UC San Diego</span>
+            <span class="cert-grade grade-excellent">99.44%</span>
+          </div>
+          <h3>Combinatorics and Probability</h3>
+          <p>Coursera · Feb 2025</p>
+          <div class="cert-tags"><span>Probability</span><span>Bayesian</span><span>Combinatorics</span><span>Python</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="ml" href="https://coursera.org/verify/FKDSVYTKX82T" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">LearnQuest</span>
+            <span class="cert-grade grade-great">92.50%</span>
+          </div>
+          <h3>Artificial Intelligence — Algorithms, Models &amp; Limitations</h3>
+          <p>Coursera · Nov 2024</p>
+          <div class="cert-tags"><span>Machine Learning</span><span>AI</span><span>Predictive Modeling</span><span>Data Ethics</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="prog" href="https://coursera.org/verify/BAX0FJRMC049" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">U. of Michigan</span>
+            <span class="cert-grade grade-perfect">100%</span>
+          </div>
+          <h3>Python Classes and Inheritance</h3>
+          <p>Coursera · Oct 2024</p>
+          <div class="cert-tags"><span>OOP</span><span>Python</span><span>Unit Testing</span><span>JSON</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="algo" href="https://coursera.org/verify/59FZCBFVSAX4" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">UC San Diego</span>
+            <span class="cert-grade grade-good">78.40%</span>
+          </div>
+          <h3>Data Structures</h3>
+          <p>Coursera · Jul 2024</p>
+          <div class="cert-tags"><span>Data Structures</span><span>Algorithms</span><span>Java</span><span>C++</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="data" href="https://coursera.org/verify/BA3M7LHU33JD" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">University of Colorado</span>
+            <span class="cert-grade grade-excellent">99.75%</span>
+          </div>
+          <h3>Database Management Essentials</h3>
+          <p>Coursera · May 2024</p>
+          <div class="cert-tags"><span>SQL</span><span>PostgreSQL</span><span>Database Design</span><span>Data Modeling</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="prog" href="https://coursera.org/verify/RTNE5CLAF5ML" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">U. of Michigan</span>
+            <span class="cert-grade grade-excellent">96.80%</span>
+          </div>
+          <h3>Python Data Structures</h3>
+          <p>Coursera · Apr 2024</p>
+          <div class="cert-tags"><span>Python</span><span>Data Structures</span><span>Data Analysis</span><span>File I/O</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="prog" href="https://coursera.org/verify/S82YVUS44AEE" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">U. of Michigan</span>
+            <span class="cert-grade grade-excellent">99.08%</span>
+          </div>
+          <h3>Programming for Everybody (Getting Started with Python)</h3>
+          <p>Coursera · Feb 2024</p>
+          <div class="cert-tags"><span>Python</span><span>Programming Principles</span><span>Debugging</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="algo" href="https://coursera.org/verify/B79PJ8KHRWRL" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">University of London</span>
+            <span class="cert-grade grade-great">92%</span>
+          </div>
+          <h3>Mathematics for Computer Science</h3>
+          <p>Coursera · Oct 2023</p>
+          <div class="cert-tags"><span>Applied Math</span><span>Algebra</span><span>Cryptography</span><span>Logical Reasoning</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="prog" href="https://coursera.org/verify/9N3QYFMGEABH" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">University of London</span>
+            <span class="cert-grade grade-excellent">96.80%</span>
+          </div>
+          <h3>How Computers Work</h3>
+          <p>Coursera · Aug 2023</p>
+          <div class="cert-tags"><span>Computer Systems</span><span>Cybersecurity</span><span>Networking</span><span>Debugging</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+        <a class="cert-card" data-cc="prog" href="https://coursera.org/verify/6XY8UJK86C9B" target="_blank" rel="noopener">
+          <div class="cert-top">
+            <span class="cert-issuer">University of London</span>
+            <span class="cert-grade grade-great">92%</span>
+          </div>
+          <h3>Introduction to Computer Programming</h3>
+          <p>Coursera · Aug 2023</p>
+          <div class="cert-tags"><span>JavaScript</span><span>Event-Driven</span><span>Computer Graphics</span><span>Debugging</span></div>
+          <span class="cert-view-link">View credential <i class="bx bx-link-external"></i></span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" class="relative px-6 py-24">
+    <div class="mx-auto max-w-7xl">
+      <h2 class="section-title" data-reveal>Education & <span class="text-cyan2">Experience</span></h2>
+      <p class="section-sub" data-reveal>A short timeline of where I've been.</p>
+
+      <div class="relative mt-14 max-w-4xl mx-auto">
+        <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-cyan2 via-violet2 to-pink2"></div>
+
+        <!-- Education -->
+        <div class="timeline-row" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="t-date">Present</span>
+            <h3>BS Computer Science — Data Science</h3>
+            <p class="t-org">Mapúa University · Manila, Philippines</p>
+            <p>Coursework: Data Mining, Machine Learning, Statistics, Database Systems, Algorithms, Software Engineering, Data Visualization.</p>
+            <div class="project-tags mt-3"><span>Capstone: ML</span><span>Data Science Track</span></div>
+          </div>
+        </div>
+
+        <!-- Chick N' Dip -->
+        <div class="timeline-row right" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="t-date">Nov 2025 – Present</span>
+            <h3>Founder · President · Chairman</h3>
+            <p class="t-org">G&amp;L Commercial Inc. — Chick N' Dip · Tarlac</p>
+            <p>Led construction planning, store design, product development, branding, and operational systems for a Filipino-flavor chicken concept. Soft-opened Jan 23, 2026.</p>
+            <div class="project-tags mt-3"><span>Founder</span><span>Operations</span><span>Branding</span></div>
+          </div>
+        </div>
+
+        <!-- Sargo Cafe -->
+        <div class="timeline-row" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="t-date">Nov 2024 – Present</span>
+            <h3>Co-Founder · Director · Corporate Secretary</h3>
+            <p class="t-org">GLS Ventures Corporation — Sargo Cafe · Tarlac</p>
+            <p>Co-founded the corporation and the Sargo Cafe brand. Handle staff recruitment, workflow optimization, menu adjustments, and operational management. Led the Feb 2026 expansion that significantly scaled customer capacity to meet growing student-market demand.</p>
+            <div class="project-tags mt-3"><span>Corporate Governance</span><span>Staff Mgmt</span><span>Retail Expansion</span></div>
+          </div>
+        </div>
+
+        <!-- Drip Cafe -->
+        <div class="timeline-row right" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="t-date">Aug 2023 – Feb 2024</span>
+            <h3>10% Investor — Drip Cafe</h3>
+            <p class="t-org">San Isidro, Tarlac · Private equity agreement</p>
+            <p>First F&amp;B venture. Contributed marketing strategies and brand visibility ideas. Exited by selling shares back to the owner. Learned market positioning matters as much as product quality.</p>
+            <div class="project-tags mt-3"><span>First Investment</span><span>Marketing</span><span>Successful Exit</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="relative px-6 py-24 bg-slate-50 dark:bg-ink-800/40">
+    <div class="mx-auto max-w-5xl">
+      <h2 class="section-title text-center" data-reveal>Let's build something <span class="text-cyan2">together</span></h2>
+      <p class="section-sub text-center" data-reveal>I'm open for opportunities, internships, and collaborations.</p>
+
+      <div class="mt-12 grid md:grid-cols-2 gap-8">
+        <!-- Form -->
+        <form id="contactForm" class="glass-card p-6 space-y-4" data-reveal action="https://formspree.io/f/xgoqlord" method="POST">
+          <div>
+            <label class="form-label" for="name">Name</label>
+            <input class="form-input" id="name" name="name" type="text" required />
+          </div>
+          <div>
+            <label class="form-label" for="email">Email</label>
+            <input class="form-input" id="email" name="email" type="email" required />
+          </div>
+          <div>
+            <label class="form-label" for="message">Message</label>
+            <textarea class="form-input" id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button class="btn-primary w-full justify-center" type="submit">
+            <i class="bx bx-paper-plane"></i> Send Message
+          </button>
+          <p id="formNote" class="text-xs text-slate-500 hidden"></p>
+        </form>
+
+        <!-- Direct links -->
+        <div class="space-y-4" data-reveal>
+          <a class="contact-link" href="mailto:cyprianandrew.g@gmail.com">
+            <i class="bx bx-envelope"></i>
+            <div><b>Email</b><span>cyprianandrew.g@gmail.com</span></div>
+          </a>
+          <a class="contact-link" href="https://github.com/Garpss" target="_blank" rel="noopener">
+            <i class="bx bxl-github"></i>
+            <div><b>GitHub</b><span>@Garpss</span></div>
+          </a>
+          <a class="contact-link" href="https://www.linkedin.com/in/cyprian-andrew-garpida-3aaa56401/" target="_blank" rel="noopener">
+            <i class="bx bxl-linkedin"></i>
+            <div><b>LinkedIn</b><span>linkedin.com/in/cyprian-andrew-garpida</span></div>
+          </a>
+          <a class="contact-link" href="#">
+            <i class="bx bx-map"></i>
+            <div><b>Location</b><span>One Taft Residence, Malate, Manila</span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="px-6 py-10 border-t border-slate-200 dark:border-white/10">
+    <div class="mx-auto max-w-7xl flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+      <p>© <span id="year"></span> Cyprian Andrew Garpida · Built with HTML, Tailwind &amp; care.</p>
+      <div class="flex items-center gap-4">
+        <a href="https://github.com/Garpss" target="_blank" rel="noopener" class="hover:text-cyan2"><i class="bx bxl-github"></i></a>
+        <a href="https://www.linkedin.com/in/cyprian-andrew-garpida-3aaa56401/" target="_blank" rel="noopener" class="hover:text-cyan2"><i class="bx bxl-linkedin"></i></a>
+        <a href="mailto:cyprianandrew.g@gmail.com" class="hover:text-cyan2"><i class="bx bx-envelope"></i></a>
+        <button id="toTop" class="ml-4 h-9 w-9 grid place-items-center rounded-lg border border-slate-200 dark:border-white/10 hover:text-cyan2 hover:border-cyan2 transition" aria-label="Back to top">
+          <i class="bx bx-chevron-up"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project modal -->
+  <div id="projectModal" class="fixed inset-0 z-[80] hidden items-center justify-center p-4">
+    <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" data-close></div>
+    <div class="relative max-w-2xl w-full glass-card p-8">
+      <button class="absolute top-4 right-4 text-slate-400 hover:text-cyan2" data-close aria-label="Close"><i class="bx bx-x text-2xl"></i></button>
+      <h3 id="modalTitle" class="font-display text-2xl font-bold mb-2"></h3>
+      <p id="modalBody" class="text-slate-600 dark:text-slate-300 mb-4"></p>
+      <div id="modalTags" class="project-tags mb-6"></div>
+      <div class="flex gap-3">
+        <a id="modalCode" target="_blank" rel="noopener" class="btn-primary"><i class="bx bxl-github"></i> View Code</a>
+        <a id="modalDemo" target="_blank" rel="noopener" class="btn-secondary"><i class="bx bx-link-external"></i> Live Demo</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>
